@@ -1,1 +1,3 @@
-Welcome to the foggy wiki!
+Welcome to the foggy wiki! This is a place for more in-depth articles, covering topics too long or complex to fit in the README.
+
+* [Backlight](Backlight)
